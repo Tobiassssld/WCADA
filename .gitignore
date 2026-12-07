@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local datasets / generated graph data
+maildir/
+data/enron_edgelist.tsv
+enron_edgelist.tsv
+
+# Local scratch outputs
+scratch/
+tmp/
+
+# Revised experiment outputs
+runs/
